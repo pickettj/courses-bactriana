@@ -1,0 +1,34 @@
+{
+ "generated": [
+  ".build_manifest.json",
+  "course_description.html",
+  "directed_study_policies.html",
+  "favicon.svg",
+  "fonts/OFL-UnifrakturMaguntia.txt",
+  "fonts/OFL.txt",
+  "fonts/pt-sans-narrow-cyrillic-700.woff2",
+  "fonts/pt-sans-narrow-latin-700.woff2",
+  "fonts/pt-sans-narrow-latin-ext-700.woff2",
+  "fonts/unifraktur-maguntia-subset.woff2",
+  "hist2902_imperial_russia_historiography_spring2027_syllabus.pdf",
+  "images/russia_in_asia_finley.jpg",
+  "index.html",
+  "note_taking_graduate.html",
+  "reading_secondary_literature.html",
+  "review_essays.html",
+  "site.js",
+  "style.css",
+  "syllabus.html",
+  "zotero.html"
+ ],
+ "sources": {
+  "course_description_imperial_russia.md": "6037b037fe313ee299947e71a268b21af394cce7",
+  "syllabus_imperial_russia.md": "9e93af7c2410d62b46b977126cba66050ccf51ac",
+  "directed_study_policies.md": "342080d74db729fa8266655451693f4a224609fc",
+  "reading_secondary_literature.md": "9ad3ec57643e01b7dc979616cad19425778a204d",
+  "review_essays.md": "2542c0d38897c4ebcbc4ac29fd5dd6b9b0c2f281",
+  "zotero.md": "4aa9b8714d672d7521961957a65970be202ef68d",
+  "note_taking_graduate.md": "6df6ecdfeb16f18937f58f3f23bab53df9857d97",
+  "hist2902_imperial_russia_historiography_spring2027.yaml": "a2d812526ffde0fd5dfcba5d898c116179527cc7"
+ }
+}
